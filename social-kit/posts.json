@@ -1,0 +1,279 @@
+[
+  {
+    "kind": "hero",
+    "fmt": "square",
+    "eyebrow": "WEB DEVELOPMENT / 01",
+    "tag": "DIGITAL EXPERIENCES",
+    "title": "NDËRTUAR<br>PËR TË<br><em>FUNKSIONUAR.</em>",
+    "body": "Dizajn. Shpejtësi. Qëllim."
+  },
+  {
+    "kind": "editorial",
+    "fmt": "square",
+    "eyebrow": "THE 90-DAY PLAN",
+    "number": "90",
+    "title": "DITË PËR<br>NJË SISTEM<br>QË RRI.",
+    "body": "Zbulim → Dizajn → Ndërtim → Optimizim",
+    "tag": "01 / PROCESS"
+  },
+  {
+    "kind": "collage",
+    "fmt": "portrait",
+    "eyebrow": "SOCIAL MEDIA / 02",
+    "tag": "STRATEGJ · PËRMBAJTJE · RRITJE",
+    "title": "PËRMBAJTJE<br>QË BËHET<br><em>BISEDË.</em>",
+    "cards": [
+      "STRATEGJ",
+      "DIZAJN & COPY",
+      "ANALITIKË"
+    ],
+    "body": "@sahoratech"
+  },
+  {
+    "kind": "poster",
+    "fmt": "square",
+    "eyebrow": "WEBSITE AUDIT",
+    "tag": "5 SHENJA",
+    "title": "FAQA JOTE<br><em>NUK FLET?</em>",
+    "body": "Ndërkohë që konkurrentët flasin."
+  },
+  {
+    "kind": "signal",
+    "fmt": "square",
+    "eyebrow": "HOW WE WORK",
+    "tag": "NGA IDEJA TE LANSIMI",
+    "title": "NE<br>NDËRTOJMË.<br><em>TI RRI.</em>",
+    "body": "DISCOVER / DESIGN / BUILD / SCALE"
+  },
+  {
+    "kind": "manifesto",
+    "fmt": "square",
+    "eyebrow": "THOUGHT OF THE WEEK",
+    "title": "Një faqe e mirë nuk kërkon shpjegim. Ajo thjesht funksionon.",
+    "by": "SAHORATECH"
+  },
+  {
+    "kind": "grid",
+    "fmt": "portrait",
+    "eyebrow": "CAROUSEL / 01",
+    "tag": "SWIPE TO EXPLORE",
+    "title": "4 HAPA<br>PËR RRI<br><em>DIXHITALE.</em>",
+    "body": "Një sistem. Çdo kanal."
+  },
+  {
+    "kind": "collage",
+    "fmt": "square",
+    "eyebrow": "CUSTOM SYSTEMS / 03",
+    "tag": "NDËRTUAR PËR TY",
+    "title": "SISTEME QË<br>E BËJNË PUNËN<br><em>MË LEHTË.</em>",
+    "cards": [
+      "CRM & ERP",
+      "REZERVIME",
+      "DASHBOARD",
+      "AUTOMATIZIM"
+    ],
+    "body": "sahoratech.com"
+  },
+  {
+    "kind": "hero",
+    "fmt": "square",
+    "eyebrow": "SOCIAL MEDIA / 04",
+    "tag": "STRATEGY FIRST",
+    "title": "SOCIAL<br><em>NUK ËSHTË</em><br>POSTIM.",
+    "body": "Është strategji, përmbajtje dhe matje."
+  },
+  {
+    "kind": "poster",
+    "fmt": "square",
+    "eyebrow": "E-COMMERCE",
+    "tag": "DYQANI YT",
+    "title": "OPEN<br><em>24/7.</em>",
+    "body": "Gjithmonë hapur. Gjithmonë gati."
+  },
+  {
+    "kind": "editorial",
+    "fmt": "square",
+    "eyebrow": "ALL-IN-ONE",
+    "number": "06",
+    "title": "NJË PARTNER.<br>ÇDO GJË.",
+    "body": "Web · Social · Sisteme · Growth · Academy · IT",
+    "tag": "NO HAND-OFFS"
+  },
+  {
+    "kind": "grid",
+    "fmt": "portrait",
+    "eyebrow": "SAHORATECH ACADEMY / 05",
+    "tag": "MËSO · NDËRTO · RRI",
+    "title": "MËSO.<br>NDËRTO.<br><em>RRI.</em>",
+    "body": "Programming track / Social media track"
+  },
+  {
+    "kind": "hero",
+    "fmt": "square",
+    "eyebrow": "FROM PRISHTINA TO THE WORLD",
+    "tag": "LOCAL ROOTS",
+    "title": "NGA<br>PRISHTINA<br><em>PËR BOTË.</em>",
+    "body": "Biznes lokal. Standard ndërkombëtar."
+  },
+  {
+    "kind": "poster",
+    "fmt": "square",
+    "eyebrow": "CHECKLIST",
+    "tag": "ÇDO FAQE",
+    "title": "DUHET<br><em>KËTO 4.</em>",
+    "body": "Shpejtësi · Përshtatje · Qartësi · Veprim"
+  },
+  {
+    "kind": "collage",
+    "fmt": "square",
+    "eyebrow": "ENTERPRISE IT / 06",
+    "tag": "IT PA ZHURMË",
+    "title": "IT QË NUK<br><em>TË NDALË</em><br>PUNËN.",
+    "cards": [
+      "SUPPORT",
+      "CLOUD",
+      "SECURITY",
+      "BACKUP"
+    ],
+    "body": "sahoratech.com"
+  },
+  {
+    "kind": "manifesto",
+    "fmt": "square",
+    "eyebrow": "REMINDER",
+    "title": "Teknologjia duhet të punojë për ty, jo ti për të.",
+    "by": "SAHORATECH"
+  },
+  {
+    "kind": "signal",
+    "fmt": "portrait",
+    "eyebrow": "@SAHORATECH",
+    "tag": "FOLLOW THE BUILD",
+    "title": "DIGITAL<br>EXPERIENCES<br><em>ENGINEERED.</em>",
+    "body": "Web · Social · Systems · Academy · IT"
+  },
+  {
+    "kind": "launch",
+    "fmt": "square",
+    "eyebrow": "LET'S TALK",
+    "title": "LE TË<br><em>NDËRTOJMË.</em>",
+    "body": "Na shkruaj sot — ne do gjejmë rrugën.",
+    "contacts": [
+      "sahoratech@gmail.com",
+      "+383 46 171 622",
+      "sahoratech.com"
+    ]
+  },
+  {
+    "kind": "hero",
+    "fmt": "landscape",
+    "eyebrow": "SAHORATECH / DIGITAL AGENCY",
+    "tag": "EST. 2024",
+    "title": "DIGITAL EXPERIENCES,<br><em>ENGINEERED.</em>",
+    "body": "A digital partner for ambitious teams."
+  },
+  {
+    "kind": "editorial",
+    "fmt": "landscape",
+    "eyebrow": "WEB DEVELOPMENT / 01",
+    "number": "01",
+    "title": "WEB THAT<br>WORKS AS<br>HARD AS YOU.",
+    "body": "Design systems · Performance · Scale",
+    "tag": "BUILT TO PERFORM"
+  },
+  {
+    "kind": "collage",
+    "fmt": "landscape",
+    "eyebrow": "SOCIAL MEDIA / 02",
+    "tag": "STRATEGY · CONTENT · REPORTING",
+    "title": "FROM CONTENT<br>TO<br><em>CONVERSATION.</em>",
+    "cards": [
+      "STRATEGY",
+      "CONTENT",
+      "INSIGHTS"
+    ],
+    "body": "sahoratech.com"
+  },
+  {
+    "kind": "grid",
+    "fmt": "landscape",
+    "eyebrow": "CUSTOM SYSTEMS / 03",
+    "tag": "CRM · ERP · AUTOMATION",
+    "title": "THE TOOLS<br>YOU ACTUALLY<br><em>NEED.</em>",
+    "body": "Built around the way your team works."
+  },
+  {
+    "kind": "signal",
+    "fmt": "landscape",
+    "eyebrow": "OUR APPROACH",
+    "tag": "THE FIRST 90 DAYS",
+    "title": "DISCOVER.<br>DESIGN.<br><em>DEPLOY.</em>",
+    "body": "A clear path from brief to launch."
+  },
+  {
+    "kind": "editorial",
+    "fmt": "landscape",
+    "eyebrow": "ALL-IN-ONE",
+    "number": "06",
+    "title": "PILLARS.<br>ONE PARTNER.",
+    "body": "Web · Social · Systems · Growth · Academy · IT",
+    "tag": "NO HAND-OFFS"
+  },
+  {
+    "kind": "poster",
+    "fmt": "landscape",
+    "eyebrow": "SAHORATECH ACADEMY / 04",
+    "tag": "NOW ENROLLING",
+    "title": "LEARN TO BUILD.<br><em>LEARN TO GROW.</em>",
+    "body": "Practical courses. Real projects."
+  },
+  {
+    "kind": "hero",
+    "fmt": "landscape",
+    "eyebrow": "ENTERPRISE IT",
+    "tag": "RELIABLE BY DESIGN",
+    "title": "ENTERPRISE IT,<br><em>WITHOUT THE<br>NOISE.</em>",
+    "body": "Support, infrastructure and security."
+  },
+  {
+    "kind": "manifesto",
+    "fmt": "landscape",
+    "eyebrow": "ON CRAFT",
+    "title": "Good design is invisible — until it's missing.",
+    "by": "SAHORATECH"
+  },
+  {
+    "kind": "grid",
+    "fmt": "landscape",
+    "eyebrow": "WHAT WE DO",
+    "tag": "ONE TEAM",
+    "title": "WHAT WE<br>HANDLE SO<br><em>YOU DON'T.</em>",
+    "body": "Website · Content · Systems · Growth · IT"
+  },
+  {
+    "kind": "collage",
+    "fmt": "landscape",
+    "eyebrow": "CAROUSEL / 01",
+    "tag": "INSIDE SAHORATECH",
+    "title": "FROM BRIEF<br>TO<br><em>BUILD.</em>",
+    "cards": [
+      "01 BRIEF",
+      "02 DESIGN",
+      "03 BUILD",
+      "04 LAUNCH"
+    ],
+    "body": "Swipe to explore →"
+  },
+  {
+    "kind": "launch",
+    "fmt": "landscape",
+    "eyebrow": "START A CONVERSATION",
+    "title": "LET'S BUILD<br><em>SOMETHING<br>GOOD.</em>",
+    "body": "Tell us what you're working on.",
+    "contacts": [
+      "sahoratech@gmail.com",
+      "sahoratech.com",
+      "linkedin.com/in/sahora-tech"
+    ]
+  }
+]

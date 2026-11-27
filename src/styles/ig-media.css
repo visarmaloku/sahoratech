@@ -1,0 +1,202 @@
+/* ==========================================================================
+   SahoraTech — Instagram case-study covers
+   Uses the brand's own public posts as textured covers, then layers the
+   existing labels/grid/chip system on top so each slot reads as a real project.
+   Loaded last so it overrides the empty gradient placeholders.
+   ========================================================================== */
+
+:root {
+  --ig-tint: linear-gradient(
+    180deg,
+    rgba(5, 5, 5, 0.1) 0%,
+    rgba(5, 5, 5, 0.34) 42%,
+    rgba(5, 5, 5, 0.94) 100%
+  );
+  --ig-stamp: rgba(255, 255, 255, 0.72);
+}
+
+.ticker-item__thumb,
+.help-card__scene,
+.showcase-card__visual,
+.project .art {
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+/* --------------------------------------------------------------------------
+   Ticker thumbnails — small live project tiles
+   -------------------------------------------------------------------------- */
+.ticker-item__thumb::before,
+.ticker-item__thumb::after {
+  display: none;
+}
+
+.ticker-item:nth-child(1) .ticker-item__thumb,
+.ticker-item:nth-child(6) .ticker-item__thumb {
+  background-image: var(--ig-tint), url("/media/ig-04.jpg");
+}
+
+.ticker-item:nth-child(2) .ticker-item__thumb,
+.ticker-item:nth-child(7) .ticker-item__thumb {
+  background-image: var(--ig-tint), url("/media/ig-06.jpg");
+}
+
+.ticker-item:nth-child(3) .ticker-item__thumb,
+.ticker-item:nth-child(8) .ticker-item__thumb {
+  background-image: var(--ig-tint), url("/media/ig-05.jpg");
+}
+
+.ticker-item:nth-child(4) .ticker-item__thumb,
+.ticker-item:nth-child(9) .ticker-item__thumb {
+  background-image: var(--ig-tint), url("/media/ig-11.jpg");
+}
+
+.ticker-item:nth-child(5) .ticker-item__thumb,
+.ticker-item:nth-child(10) .ticker-item__thumb {
+  background-image: var(--ig-tint), url("/media/ig-12.jpg");
+}
+
+/* --------------------------------------------------------------------------
+   01 / WEB · 02 / SOCIAL · 03 / SYSTEMS
+   -------------------------------------------------------------------------- */
+.help-card:nth-child(1) .help-card__scene {
+  background-image: var(--ig-tint), url("/media/ig-01.jpg");
+}
+
+.help-card:nth-child(2) .help-card__scene {
+  background-image: var(--ig-tint), url("/media/ig-02.jpg");
+}
+
+.help-card:nth-child(3) .help-card__scene {
+  background-image: var(--ig-tint), url("/media/ig-07.jpg");
+}
+
+.help-card__scene::after,
+.showcase-card__visual::after,
+.art::after {
+  content: "SAHORA Tech / CASE STUDY";
+  position: absolute;
+  top: 13px;
+  right: 14px;
+  z-index: 4;
+  padding: 6px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 999px;
+  background: rgba(5, 5, 6, 0.56);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  font-family: var(--font-mono);
+  font-size: 7.5px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ig-stamp);
+  pointer-events: none;
+}
+
+/* --------------------------------------------------------------------------
+   Editorial showcase — real cover behind the mock UI
+   -------------------------------------------------------------------------- */
+.showcase-card:nth-child(1) .showcase-card__visual {
+  background-image: var(--ig-tint), url("/media/ig-04.jpg");
+}
+
+.showcase-card:nth-child(2) .showcase-card__visual {
+  background-image: var(--ig-tint), url("/media/ig-05.jpg");
+}
+
+.showcase-card:nth-child(3) .showcase-card__visual {
+  background-image: var(--ig-tint), url("/media/ig-06.jpg");
+}
+
+.showcase-card:nth-child(4) .showcase-card__visual {
+  background-image: var(--ig-tint), url("/media/ig-11.jpg");
+}
+
+.showcase-card__visual .mock-window {
+  background: rgba(12, 12, 14, 0.8);
+  backdrop-filter: blur(10px) saturate(120%);
+  -webkit-backdrop-filter: blur(10px) saturate(120%);
+}
+
+.showcase-card__visual .social-grid__item {
+  opacity: 0.86;
+}
+
+/* --------------------------------------------------------------------------
+   Work gallery — nine project covers
+   -------------------------------------------------------------------------- */
+.art {
+  --ig-art: url("/media/ig-04.jpg");
+}
+
+.project .art {
+  background-color: #080605;
+  background-image: var(--ig-tint), var(--ig-art);
+}
+
+.art--1 {
+  --ig-art: url("/media/ig-03.jpg");
+}
+
+.art--2 {
+  --ig-art: url("/media/ig-08.jpg");
+}
+
+.art--3 {
+  --ig-art: url("/media/ig-09.jpg");
+}
+
+.art--4 {
+  --ig-art: url("/media/ig-10.jpg");
+}
+
+.art--5 {
+  --ig-art: url("/media/ig-12.jpg");
+}
+
+.art--6 {
+  --ig-art: url("/media/ig-07.jpg");
+}
+
+.art--7 {
+  --ig-art: url("/media/ig-02.jpg");
+}
+
+.art--8 {
+  --ig-art: url("/media/ig-11.jpg");
+}
+
+/* Our own site gets the SahoraTech-branded post, not the Mira cover. */
+.project:has(.project__link[aria-label="SahoraTech website case study"]) .art {
+  --ig-art: url("/media/ig-01.jpg");
+}
+
+/* Keep the animated artwork legible on top of photography. */
+.project .art__mark {
+  text-shadow: 0 8px 34px rgba(0, 0, 0, 0.9);
+}
+
+.project .art__chip {
+  background: rgba(5, 3, 2, 0.66);
+}
+
+@media (max-width: 700px) {
+  .help-card__scene::after,
+  .showcase-card__visual::after,
+  .art::after {
+    top: 10px;
+    right: 10px;
+    font-size: 6.5px;
+    padding: 5px 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker-item__thumb,
+  .help-card__scene,
+  .showcase-card__visual,
+  .project .art {
+    background-attachment: scroll;
+  }
+}
