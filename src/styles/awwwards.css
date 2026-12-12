@@ -357,6 +357,35 @@
   background: radial-gradient(120% 120% at 50% 100%, #17171c, #080808 70%);
 }
 
+.showcase-card__visual--photo {
+  display: block;
+  padding: 0;
+  background: #0b0b0d;
+}
+
+.showcase-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: saturate(0.55) brightness(0.74) contrast(1.06);
+  transform: scale(1.01);
+  transition: transform 1s var(--ease), filter 0.7s ease;
+}
+
+.showcase-card__visual--photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(5,5,5,0.02) 0%, rgba(5,5,5,0.08) 35%, rgba(5,5,5,0.56) 100%);
+  pointer-events: none;
+}
+
+.showcase-card:hover .showcase-card__img {
+  transform: scale(1.04);
+  filter: saturate(0.82) brightness(0.86) contrast(1.04);
+}
+
 .mock-window {
   width: 76%;
   overflow: hidden;
