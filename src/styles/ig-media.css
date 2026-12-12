@@ -27,34 +27,41 @@
 /* --------------------------------------------------------------------------
    Ticker thumbnails — small live project tiles
    -------------------------------------------------------------------------- */
+.ticker-item__thumb {
+  border-radius: 6px;
+  overflow: hidden;
+  background-size: cover !important;
+  background-position: center 20% !important;
+  filter: saturate(0.92) brightness(0.98);
+}
+
 .ticker-item__thumb::before,
 .ticker-item__thumb::after {
   display: none;
 }
 
-.ticker-item:nth-child(1) .ticker-item__thumb,
+.ticker-item:nth-child(1) .ticker-item__thumb {
+  background-image: url("/media/projects/nova-bank.jpeg") !important;
+}
+
+.ticker-item:nth-child(2) .ticker-item__thumb {
+  background-image: url("/media/projects/lumen-store.jpeg") !important;
+}
+
+.ticker-item:nth-child(3) .ticker-item__thumb {
+  background-image: url("/media/projects/atlas-fit.jpeg") !important;
+}
+
+.ticker-item:nth-child(4) .ticker-item__thumb {
+  background-image: url("/media/projects/coden-academy.jpeg") !important;
+}
+
+.ticker-item:nth-child(5) .ticker-item__thumb {
+  background-image: url("/media/projects/vela-coffee.jpeg") !important;
+}
+
 .ticker-item:nth-child(6) .ticker-item__thumb {
-  background-image: var(--ig-tint), url("/media/ig-04.jpg");
-}
-
-.ticker-item:nth-child(2) .ticker-item__thumb,
-.ticker-item:nth-child(7) .ticker-item__thumb {
-  background-image: var(--ig-tint), url("/media/ig-06.jpg");
-}
-
-.ticker-item:nth-child(3) .ticker-item__thumb,
-.ticker-item:nth-child(8) .ticker-item__thumb {
-  background-image: var(--ig-tint), url("/media/ig-05.jpg");
-}
-
-.ticker-item:nth-child(4) .ticker-item__thumb,
-.ticker-item:nth-child(9) .ticker-item__thumb {
-  background-image: var(--ig-tint), url("/media/ig-11.jpg");
-}
-
-.ticker-item:nth-child(5) .ticker-item__thumb,
-.ticker-item:nth-child(10) .ticker-item__thumb {
-  background-image: var(--ig-tint), url("/media/ig-12.jpg");
+  background-image: url("/media/projects/sahoratech.jpeg") !important;
 }
 
 /* --------------------------------------------------------------------------
