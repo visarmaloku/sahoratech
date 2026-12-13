@@ -68,15 +68,25 @@
    01 / WEB · 02 / SOCIAL · 03 / SYSTEMS
    -------------------------------------------------------------------------- */
 .help-card:nth-child(1) .help-card__scene {
-  background-image: var(--ig-tint), url("/media/ig-01.jpg");
+  background-image: url("/media/projects/nova-bank.jpeg");
+  background-position: center 20%;
 }
 
 .help-card:nth-child(2) .help-card__scene {
-  background-image: var(--ig-tint), url("/media/ig-02.jpg");
+  background-image: url("/media/projects/atlas-fit.jpeg");
+  background-position: center 20%;
 }
 
 .help-card:nth-child(3) .help-card__scene {
-  background-image: var(--ig-tint), url("/media/ig-07.jpg");
+  background-image: url("/media/projects/northwind.jpeg");
+  background-position: center 20%;
+}
+
+.help-card__scene {
+  filter: none !important;
+}
+.help-card__scene::before {
+  background: linear-gradient(180deg, rgba(5,5,5,0.0) 55%, rgba(5,5,5,0.18) 100%) !important;
 }
 
 .help-card__scene::after,
@@ -84,8 +94,11 @@
 .art::after {
   content: "SAHORA Tech / CASE STUDY";
   position: absolute;
+  inset: auto;
   top: 13px;
   right: 14px;
+  bottom: auto;
+  left: auto;
   z-index: 4;
   padding: 6px 10px;
   border: 1px solid rgba(255, 255, 255, 0.22);
