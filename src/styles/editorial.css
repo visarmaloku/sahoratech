@@ -600,43 +600,35 @@ body {
 
 .method__visual {
   position: relative;
+  display: grid;
+  place-items: center;
   width: 92px;
   height: 72px;
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 8px;
-  background: #070707;
+  background: radial-gradient(120% 120% at 30% 18%, rgba(255, 94, 42, 0.18), #070707 72%);
+  color: var(--accent-soft);
 }
 
-.method__visual::before {
-  content: "";
-  position: absolute;
-  inset: 16px;
-  border: 1px solid var(--accent);
-  border-radius: 50%;
-  animation: orbitSpin 8s linear infinite;
+.method__visual .icon {
+  width: 28px;
+  height: 28px;
+  stroke-width: 1.35;
+  transition: transform 0.45s var(--ease), color 0.35s ease;
+}
+
+.method__item:hover .method__visual .icon {
+  color: var(--accent);
+  transform: translateY(-2px) scale(1.06);
 }
 
 .method__visual::after {
   content: "";
   position: absolute;
-  inset: 28px;
-  background: var(--accent);
-  border-radius: 3px;
-  opacity: 0.65;
-  animation: thumbPulse 3s ease-in-out infinite;
-}
-
-.method__item:nth-child(2) .method__visual::before {
-  border-radius: 3px;
-  animation-name: orbitShift;
-}
-.method__item:nth-child(3) .method__visual::before {
-  animation-duration: 12s;
-}
-.method__item:nth-child(4) .method__visual::before {
-  border-style: dashed;
-  animation-duration: 16s;
+  inset: 0;
+  background: linear-gradient(140deg, rgba(255, 255, 255, 0.07), transparent 58%);
+  pointer-events: none;
 }
 
 .method__num {
